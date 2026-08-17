@@ -1,23 +1,19 @@
-import os
+from langchain_chroma import Chroma
 
-from dotenv import load_dotenv
-from sqlalchemy import create_engine
-
-load_dotenv()
+from langchain_embeddings import get_langchain_embeddings
 
 
-def get_engine():
+def get_vector_store():
     """
-    Create and return SQLAlchemy engine.
+    Create or load Chroma vector database.
     """
 
-    database_url = os.getenv("DATABASE_URL")
+    embeddings = get_langchain_embeddings()
 
-    if not database_url:
-        raise ValueError(
-            "DATABASE_URL not found in .env file"
-        )
+    vector_store = Chroma(
+        collection_name="enterprise_docs",
+        embedding_function=embeddings,
+        persist_directory="./chroma_db"
+    )
 
-    engine = create_engine(database_url)
-
-    return engine
+    return vector_store

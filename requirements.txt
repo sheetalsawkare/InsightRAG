@@ -14,3 +14,9 @@ uvicorn
 fastembed
 sqlalchemy
 psycopg
+langchain-chroma
+chromadb
+sentence-transformers
+ragas
+datasets
+groq

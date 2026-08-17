@@ -1,0 +1,151 @@
+[
+  {
+    "id": 1,
+    "question": "Who can employees report workplace complaints to?",
+    "answer": "Employees can report workplace complaints to the founder they report to, any founder, or B (b@getclef.com).",
+    "expected_documents": ["Complaint Policy.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 2,
+    "question": "What happens if a founder is the subject of a complaint?",
+    "answer": "The remaining founders determine how to handle the complaint, and reports of founder harassment or gross misconduct trigger an outside investigator.",
+    "expected_documents": ["Complaint Policy.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 3,
+    "question": "How many paid vacation days do employees receive each year?",
+    "answer": "Employees receive 15 days of paid vacation per year.",
+    "expected_documents": ["Vacation and Sick Leave.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 4,
+    "question": "How much sick leave can an employee accumulate?",
+    "answer": "Employees accrue one hour of sick leave for every 30 hours worked and cannot accrue more than 5 days.",
+    "expected_documents": ["Vacation and Sick Leave.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 5,
+    "question": "When are company budgets created?",
+    "answer": "Budgets are created immediately after company OKRs are set.",
+    "expected_documents": ["Budgeting.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 6,
+    "question": "Name three categories included in Clef's quarterly budget.",
+    "answer": "Technical Infrastructure, Marketing, and Security.",
+    "expected_documents": ["Budgeting.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 7,
+    "question": "How many interview stages are part of Clef's hiring process?",
+    "answer": "There are three stages: Informal/Coffee Interview, Technical Interview, and Team Fit Interview.",
+    "expected_documents": ["Interview Process.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 8,
+    "question": "How long is the technical interview?",
+    "answer": "The technical interview lasts two hours.",
+    "expected_documents": ["Interview Process.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 9,
+    "question": "What accounts are created for a new employee before arrival?",
+    "answer": "Google Apps, Gmail, Google Drive, Calendar, Slack, and Trello accounts.",
+    "expected_documents": ["Onboarding.md"],
+    "difficulty": "medium"
+  },
+  {
+    "id": 10,
+    "question": "What should happen on a new employee's first day?",
+    "answer": "The employee should be welcomed, have equipment ready, spend time with the onboarding lead, eat lunch with the team, and publish something publicly.",
+    "expected_documents": ["Onboarding.md"],
+    "difficulty": "medium"
+  },
+  {
+    "id": 11,
+    "question": "What are the six steps in the asset management procedure?",
+    "answer": "Asset Identification, Ownership Assignment, Classification, Protection, Monitoring and Auditing, and Decommissioning.",
+    "expected_documents": ["Asset_Management_Procedure_Template.docx"],
+    "difficulty": "medium"
+  },
+  {
+    "id": 12,
+    "question": "What is the purpose of the annual system access review?",
+    "answer": "To ensure access rights remain appropriate, align with current roles, and comply with least privilege principles.",
+    "expected_documents": ["Annual_System_Access_Review_Procedure_Template.docx"],
+    "difficulty": "medium"
+  },
+  {
+    "id": 13,
+    "question": "What approval is required before extended remote work?",
+    "answer": "Manager approval is required before extended remote work.",
+    "expected_documents": ["Working Remotely.md"],
+    "difficulty": "medium"
+  },
+  {
+    "id": 14,
+    "question": "How much referral bonus does Clef offer for successful employee referrals?",
+    "answer": "Clef offers a $5,000 referral bonus.",
+    "expected_documents": ["Referral Bonuses.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 15,
+    "question": "What recruiting channels does Clef use to attract candidates?",
+    "answer": "Referrals, outbound recruiting, and inbound applications.",
+    "expected_documents": ["Sourcing Candidates.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 16,
+    "question": "What salary is offered to a technical employee with less than five years of experience?",
+    "answer": "$100,000 per year.",
+    "expected_documents": ["Salary and Equity Compensation.md"],
+    "difficulty": "easy"
+  },
+  {
+    "id": 17,
+    "question": "How are new employees onboarded and granted access to company resources?",
+    "answer": "Accounts are created, Google Drive folders are configured, and access to company resources is provided before arrival.",
+    "expected_documents": [
+      "Onboarding.md",
+      "Sharing Files.md"
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": 18,
+    "question": "How does Clef encourage employee referrals while addressing diversity concerns?",
+    "answer": "Clef offers referral bonuses and actively promotes diversity through targeted recruiting efforts.",
+    "expected_documents": [
+      "Referral Bonuses.md",
+      "Sourcing Candidates.md"
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": 19,
+    "question": "What security practices help protect organizational assets?",
+    "answer": "Asset inventories, ownership assignment, classification, protection controls, monitoring, audits, and annual access reviews.",
+    "expected_documents": [
+      "Asset_Management_Procedure_Template.docx",
+      "Annual_System_Access_Review_Procedure_Template.docx"
+    ],
+    "difficulty": "hard"
+  },
+  {
+    "id": 20,
+    "question": "Describe the process from a candidate accepting an offer to completing their first week at Clef.",
+    "answer": "The process includes paperwork, account creation, onboarding preparation, first-day activities, and first-week learning and integration.",
+    "expected_documents": ["Onboarding.md"],
+    "difficulty": "hard"
+  }
+]

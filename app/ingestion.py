@@ -4,6 +4,7 @@ from pathlib import Path
 from collections import Counter
 from chunking import create_chunks
 from embed_chunks import generate_chunk_embeddings
+from index_documents import index_chunks
 
 md_loader = DirectoryLoader(
     "data",
@@ -36,12 +37,5 @@ for doc in documents:
 chunks = create_chunks(documents)
 
 # generate embeddings
-chunk_records = generate_chunk_embeddings(chunks)
-print(f"Chunks: {len(chunks)}")
-print(f"Embeddings: {len(chunk_records)}")
-print(
-    f"Embedding Dimension: {len(chunk_records[0]['embedding'])}"
-)
+index_chunks(chunks)
 
-print("\nSample Record:\n")
-print(chunk_records[0].keys())

@@ -1,0 +1,33 @@
+name: RAG Evaluation
+
+on:
+  push:
+  pull_request:
+
+jobs:
+
+  evaluate:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Build Vector Index
+        run: |
+          python app/ingestion.py
+
+      - name: Run Retrieval Evaluation
+        run: |
+          python app/evaluate.py
